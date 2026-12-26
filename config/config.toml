@@ -1,0 +1,9 @@
+[tempestdigi]
+account = ""
+password = ""
+url_base = "https://meteo.local2.tempestdigi.com"
+url_login = "api/Account/login"
+url_weather_auto = "api/weather/auto"
+
+[system]
+path_cookie = "./config/cookie.json"
